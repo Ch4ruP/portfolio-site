@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Charu Patel">
+  <style>
+    .center {
+      fill: #7a8000;
+    }
+    .dot circle {
+      fill: #7a8000;
+    }
+    @media (prefers-color-scheme: dark) {
+      .center {
+        fill: #e8e4b8;
+      }
+      .dot circle {
+        fill: #e8e4b8;
+      }
+    }
+  </style>
+  <circle class="center" cx="16" cy="16" r="8.25" />
+  <g class="dot" transform="translate(16 16)">
+    <circle cx="0" cy="-11.25" r="2.75" />
+    <circle cx="0" cy="-11.25" r="2.75" transform="rotate(45)" />
+    <circle cx="0" cy="-11.25" r="2.75" transform="rotate(90)" />
+    <circle cx="0" cy="-11.25" r="2.75" transform="rotate(135)" />
+    <circle cx="0" cy="-11.25" r="2.75" transform="rotate(180)" />
+    <circle cx="0" cy="-11.25" r="2.75" transform="rotate(225)" />
+    <circle cx="0" cy="-11.25" r="2.75" transform="rotate(270)" />
+    <circle cx="0" cy="-11.25" r="2.75" transform="rotate(315)" />
+  </g>
+</svg>

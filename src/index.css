@@ -1,0 +1,43 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --olive: #7a8000;
+  --olive-light: #b5bd30;
+  --cream: #fdfae1;
+  --maroon: #5d1a1a;
+  --orange: #d37321;
+  --cyan: #7ee8fa;
+  --black: #111;
+  --nav-text: #e8e4b8;
+  --font-serif: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  font-family: var(--font-serif);
+  background: var(--olive);
+  color: var(--black);
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+ul {
+  list-style: none;
+}
